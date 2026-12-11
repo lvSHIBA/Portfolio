@@ -3,141 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio d’Elwan CHEYSSON, étudiant en BTS SIO option SISR : compétences, réalisations, certifications et veille.">
+    <title>Portfolio - Elwan CHEYSSON</title>
     <link rel="stylesheet" href="style.css">
-    <title>Portefolio - Elwan CHEYSSON</title>
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>Elwan CHEYSSON</h1>
-        <nav>
-            <a href="#acceuil">Acceuil</a>
-            <a href="#a_propos">À propos</a>
-            <a href="#competences">Compétences</a>
-            <a href="#projets">Projets</a>
-            <a href="#contact">Contact</a>
-        </nav>
+    <a class="skip" href="#a_propos">Aller au contenu</a>
+
+    <header class="entete">
+        <div class="wrap entete-ligne">
+            <a class="logo" href="#accueil" aria-label="Elwan CHEYSSON, retour à l’accueil">Elwan CHEYSSON</a>
+            <nav aria-label="Principal">
+                <a href="#a_propos">À propos</a>
+                <a href="#competences">Compétences</a>
+                <a href="#realisations">Réalisations</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#veille">Veille</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
     </header>
 
-    <section id="acceuil">
-        <img src="image-acceuil.jpg" alt="Image d'acceuil">
-        <h1>Elwan CHEYSSON</h1>
-        <p>Étudiant en BTS SIO SISR</p>
-        <button onclick="window.location.href='Portefolio.html'">Découvrir mon portefolio</button>
-    </section>
+    <main>
+        <section id="accueil" class="hero">
+            <canvas id="fond" aria-hidden="true"></canvas>
+            <div class="wrap hero-contenu">
+                <h1 id="nom" aria-label="Elwan CHEYSSON">
+                    <span aria-hidden="true">Elwan</span>
+                    <span aria-hidden="true">CHEYSSON</span>
+                </h1>
+                <p class="metier">Étudiant en BTS SIO, option SISR</p>
+                <p class="actions">
+                    <a class="btn" href="#realisations">Voir mes réalisations</a>
+                    <a class="btn alt" href="#contact">Me contacter</a>
+                </p>
+            </div>
+        </section>
 
-    <section id="languages">
-        <div class="language">
-            <img src="Images/Icons/HTML.svg" alt="Icon HTML">
-            <p>HTML</p>
-        </div>
-        <div class="language">
-            <img src="Images/Icons/CSS.svg" alt="Icon CSS">
-            <p>CSS</p>
-        </div>
-        <div class="language">
-            <img src="Images/Icons/JS.svg" alt="Icon JavaScript">
-            <p>JavaScript</p>
-        </div>
-        <div class="language">
-            <img src="Images/Icons/PHP.svg" alt="Icon PHP">
-            <p>PHP</p>
-        </div>
-    </section>
+        <section id="languages" class="wrap" aria-labelledby="t-tech">
+            <h2 id="t-tech">Technologies</h2>
+            <ul class="langues">
+                <li><img src="/Users/elwan/Library/Mobile Documents/com~apple~CloudDocs/Cours/BTS SIO/1er/Developpement/Portfolio/Images/Icons/HTML.svg" alt="" width="48" height="48"><span>HTML</span></li>
+                <li><img src="/Users/elwan/Library/Mobile Documents/com~apple~CloudDocs/Cours/BTS SIO/1er/Developpement/Portfolio/Images/Icons/CSS.svg" alt="" width="48" height="48"><span>CSS</span></li>
+                <li><img src="/Users/elwan/Library/Mobile Documents/com~apple~CloudDocs/Cours/BTS SIO/1er/Developpement/Portfolio/Images/Icons/JS.svg" alt="" width="48" height="48"><span>JavaScript</span></li>
+                <li><img src="/Users/elwan/Library/Mobile Documents/com~apple~CloudDocs/Cours/BTS SIO/1er/Developpement/Portfolio/Images/Icons/PHP.svg" alt="" width="48" height="48"><span>PHP</span></li>
+            </ul>
+        </section>
 
-    <section id="a_propos">
-        <h2>À propos de moi</h2>
-        <img src="image-a_propos.jpg" alt="Image à propos de moi">
-        <p>Je suis un étudiant passionné par l'informatique et le développement web. J'aime apprendre de nouvelles technologies et travailler sur des projets innovants.</p>
-        <a href="profil.pdf" download>En savoir plus -></a>
-    </section>
+        <section id="a_propos" class="wrap">
+            <h2>À propos de moi</h2>
+            <p class="texte">Je suis un étudiant passionné par l’informatique et le développement web. J’aime apprendre de nouvelles technologies et travailler sur des projets innovants.</p>
+            <p><a class="btn" href="profil.pdf" download>Télécharger mon profil (PDF)</a></p>
+        </section>
 
-    <section id="competences">
-        <h2>Compétences</h2>
-        <div class="competence">
-            <h3>Compétence 1</h3>
-            <p>Description de la compétence 1.</p>
-        </div>
-        <div class="competence">
-            <h3>Compétence 2</h3>
-            <p>Description de la compétence 2.</p>
-        </div>
-        <div class="competence">
-            <h3>Compétence 3</h3>
-            <p>Description de la compétence 3.</p>
-        </div>
-        <div class="competence">
-            <h3>Compétence 4</h3>
-            <p>Description de la compétence 4.</p>
-        </div>
-        <div class="competence">
-            <h3>Compétence 5</h3>
-            <p>Description de la compétence 5.</p>
-        </div>
-        <div class="competence">
-            <h3>Compétence 6</h3>
-            <p>Description de la compétence 6.</p>
-        </div>
-    </section>
+        <section id="competences" class="wrap">
+            <h2>Compétences</h2>
+            <div class="rangee"><h3>Administration systèmes</h3><p>Installation, configuration et maintien de serveurs Windows et Linux.</p></div>
+            <div class="rangee"><h3>Réseaux</h3><p>Adressage, VLAN, routage et configuration des équipements d’un réseau d’entreprise.</p></div>
+            <div class="rangee"><h3>Virtualisation</h3><p>Déploiement de machines virtuelles et de laboratoires de test.</p></div>
+            <div class="rangee"><h3>Supervision</h3><p>Surveillance de l’état des services et traitement des alertes.</p></div>
+            <div class="rangee"><h3>Cybersécurité</h3><p>Sécurisation des accès, sauvegardes et bonnes pratiques de protection.</p></div>
+            <div class="rangee"><h3>Scripts et automatisation</h3><p>Automatisation des tâches répétitives en Bash, PowerShell ou PHP.</p></div>
+        </section>
 
-    <section id="realisations">
-        <h2>Réalisations</h2>
-        <div class="realisation">
-            <h3>Réalisations 1</h3>
-            <img src="image-realisation1.jpg" alt="Image 1">
-            <p>Description de la réalisation 1.</p>
-            <button onclick="window.location.href='realisations.html'">Découvrir</button>
+        <section id="realisations" class="wrap">
+            <h2>Réalisations</h2>
+            <a class="rangee lien" href="realisations.html"><h3>Réalisation 1</h3><p>Description de la réalisation 1.</p></a>
+            <a class="rangee lien" href="realisations.html"><h3>Réalisation 2</h3><p>Description de la réalisation 2.</p></a>
+        </section>
+
+        <section id="certifications" class="wrap">
+            <h2>Certifications</h2>
+            <a class="rangee lien" href="certifications.html"><h3>Certification 1</h3><p>Description de la certification 1.</p></a>
+            <a class="rangee lien" href="certifications.html"><h3>Certification 2</h3><p>Description de la certification 2.</p></a>
+        </section>
+
+        <section id="veille" class="wrap">
+            <h2>Veille</h2>
+            <a class="rangee lien" href="veille.html"><h3>Veille 1</h3><p>Description de la veille 1.</p></a>
+            <a class="rangee lien" href="veille.html"><h3>Veille 2</h3><p>Description de la veille 2.</p></a>
+        </section>
+
+        <section id="contact" class="wrap">
+            <h2>Contact</h2>
+            <form action="submit_form.php" method="POST">
+                <label for="name">Nom</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button class="btn" type="submit">Envoyer le message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pied">
+        <div class="wrap">
+            <p>© 2026 Elwan CHEYSSON. Tous droits réservés.</p>
         </div>
-        <div class="realisation">
-            <h3>Réalisations 2</h3>
-            <img src="image-realisation2.jpg" alt="Image 2">
-            <p>Description de la réalisation 2.</p>
-            <button onclick="window.location.href='realisations.html'">Découvrir</button>
-        </div>
-    </section>
-
-    <section id="certifications">
-        <h2>Certifications</h2>
-        <div class="certification" onclick="window.location.href='certifications.html'">
-            <h3>Certification 1</h3>
-            <p>Description de la certification 1.</p>
-        </div>
-        <div class="certification" onclick="window.location.href='certifications.html'">
-            <h3>Certification 2</h3>
-            <p>Description de la certification 2.</p>
-        </div>
-    </section>
-
-    <section id="Veille">
-        <h2>Veille</h2>
-        <div class="veille" onclick="window.location.href='veille.html'">
-            <h3>Veille 1</h3>
-            <p>Description de la veille 1.</p>
-        </div>
-        <div class="veille" onclick="window.location.href='veille.html'">
-            <h3>Veille 2</h3>
-            <p>Description de la veille 2.</p>
-        </div>
-    </section>
-
-    <section id="contact">
-        <h2>Contact</h2>
-        <form action="submit_form.php" method="POST">
-            <label for="name">Nom</label>
-            <input type="text" id="name" name="name" required>
-
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required>
-
-            <label for="message">Message</label>
-            <textarea id="message" name="message" required></textarea>
-
-            <button type="submit">Envoyer</button>
-        </form>
-    </section>
-
-    <footer>
-        <h1>ELWAN CHEYSSON</h1>
-        <p>&copy; 2026 Elwan CHEYSSON. Tous droits réservés.</p>
     </footer>
 </body>
 </html>
